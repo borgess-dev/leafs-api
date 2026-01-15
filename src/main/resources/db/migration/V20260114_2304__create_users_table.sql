@@ -1,0 +1,10 @@
+CREATE TABLE users(
+    id BINARY(16) PRIMARY KEY,
+    name VARCHAR(64) NOT NULL,
+    username VARCHAR(24) NOT NULL,
+    email VARCHAR(64) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    is_deleted BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME
+);

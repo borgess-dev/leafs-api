@@ -1,0 +1,5 @@
+DELETE FROM posts;
+
+ALTER TABLE posts ADD COLUMN author BINARY(16) NOT NULL;
+
+ALTER TABLE posts ADD CONSTRAINT fk_post_author FOREIGN KEY(author) REFERENCES users(id);
